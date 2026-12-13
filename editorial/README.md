@@ -14,6 +14,6 @@ Begin with the story, not the table. Treat the study guide as a memory aid for c
 
 When writing, bring a short charter digest, the relevant guide section, only the sources needed to resolve a consequential detail, a continuity note and a little neighboring accepted verse. Record major artistic or interpretive decisions in one place; ordinary wording iterations can live in Git history.
 
-The [research corpus](../corpus/README.md) and [manuscript research dossiers](../corpus/research/README.md) remain available for verification. The original seven published books, website and artwork remain untouched.
+The [research corpus](../corpus/README.md) and [manuscript research dossiers](../corpus/research/README.md) remain available for verification. The complete first edition is preserved in [Git history](https://github.com/gavindean90/the-twins-of-xibalba/tree/ebb186b1d11feb7610cb2e660542ea2fb740b9ca). The reading website now presents the expanded second edition; the artwork is retained.
 
-**Status:** Working editorial documents for author review; no second-edition verse has been approved or published.
+**Status:** Book I has been accepted for publication. Book II remains under editorial review. Publish each accepted book by synchronizing its root Markdown and HTML, updating the homepage, navigation and README, and checking the verse against the accepted manuscript. Never list an unapproved book on the reading website.
