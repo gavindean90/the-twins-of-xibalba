@@ -26,7 +26,7 @@ The skull spat in her hand. And though
 She'd seen it fall a moment ago,  
 Her palm had not a drop to show.  
 The skull spoke of the life that would grow  
-In the world above Xibalba.  
+From the dead in Xibalba.  
 “No flesh remains upon my face,  
 But children live to take my place;  
 They carry what death can't erase  
@@ -42,10 +42,10 @@ Go to the earth, and you will know
 What life can rise from death below  
 In the depths of Xibalba.”
 
-She went back home. Inside her grew  
-The children of the man they slew.  
-Six months went by; her father knew,  
-And went for counsel from the two  
+Back home, the children in her grew.  
+Six months went by; her father knew  
+She was pregnant. He had no clue  
+Who'd been with her. He sought the two  
 Great kings of Xibalba.  
 “Go question her,” the rulers said.  
 “If she won't tell you, strike her dead.  
@@ -143,8 +143,8 @@ One ear of maize was far too small
 To feed the house above Xibalba.
 
 She prayed for help. Then Xquic drew  
-The silk from where the one ear grew.  
-She put the silk in her net. A few  
+The threads of silk from the ear that grew.  
+She put them in her net. A few  
 Ears appeared, then dozens too,  
 In the fields above Xibalba.  
 Some animals took up the net;  
