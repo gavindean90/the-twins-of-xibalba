@@ -31,6 +31,7 @@ The expanded second edition is being published book by book.
 | Book | Title | Web Edition | Markdown Edition | Synopsis |
 | :--- | :--- | :---: | :---: | :--- |
 | **Book I** | **The First Ballgame** | [Read Online](book-1.html) | [book-1.md](book-1.md) | The first brothers' ballgame awakens the Lords of Death. |
+| **Book II** | **The Daughter of Xibalba** | [Read Online](book-2.html) | [book-2.md](book-2.md) | Xquic defies the Lords of Death and carries the twins to the world above. |
 
 The complete seven-book first edition is preserved in [Git history](https://github.com/gavindean90/the-twins-of-xibalba/tree/ebb186b1d11feb7610cb2e660542ea2fb740b9ca) and is no longer part of the current reading website.
 
@@ -41,7 +42,7 @@ The complete seven-book first edition is preserved in [Git history](https://gith
 The epic is composed in a strict 9-line stanza form, predominantly in iambic tetrameter, with an embedded refrain:
 
 - **Rhyme & Meter**: Each 9-line stanza opens with four rhymed tetrameter verses, resolves into an underworld refrain ending in *Xibalba*, continues with three rhymed tetrameter verses, and concludes with a second terminal refrain in *Xibalba*.
-- **Scope**: The published second edition currently spans **17 stanzas** and **153 verses** in Book I.
+- **Scope**: The published second edition currently spans **34 stanzas** and **306 verses** across Books I and II.
 
 ---
 
